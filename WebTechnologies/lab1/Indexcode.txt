@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Webpage</title>
+</head>
+
+<body>
+
+    <h1>My First Webpage</h1>
+
+    <hr>
+
+    <h2>About Me</h2>
+
+    <p>
+        Hello! My name is Nagalakshmi.
+        I am a Computer Science Engineering student.
+        I enjoy learning programming and web technologies.
+        I want to become a software developer.
+    </p>
+
+    <hr>
+
+    <h2>My Favourite Image</h2>
+
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+         alt="Computer Technology" width="300">
+
+    <hr>
+
+    <h2>My Favourite Subjects</h2>
+
+    <ol>
+        <li>Java Programming</li>
+        <li>Data Structures</li>
+        <li>Web Technologies</li>
+    </ol>
+
+    <hr>
+
+    <h2>My Hobbies</h2>
+
+    <ul>
+        <li>Listening to Music</li>
+        <li>Reading Books</li>
+        <li>Learning New Skills</li>
+    </ul>
+
+    <hr>
+
+    <h2>Useful Website</h2>
+
+    <a href="https://www.google.com" target="_blank">
+        Visit Google
+    </a>
+
+</body>
+</html>
